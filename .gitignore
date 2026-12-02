@@ -1,0 +1,8 @@
+BLENDER=4.1+
+OUTPUT=output
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+*.mp4
+*.png
